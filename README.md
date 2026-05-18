@@ -1,0 +1,1 @@
+# goldenRule-3
